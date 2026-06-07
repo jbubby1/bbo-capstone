@@ -1,0 +1,12 @@
+# Core scientific stack
+numpy>=2.0,<3.0
+scipy>=1.13,<2.0
+scikit-learn>=1.5,<2.0
+matplotlib>=3.8,<4.0
+
+# Deep-learning framework (used for the small-MLP gradient diagnostic only;
+# Keras ships with TensorFlow >= 2.16 as `tf.keras`, no separate install needed)
+tensorflow>=2.15,<3.0
+
+# Notebooks (pin the kernel; not strictly needed if running outside Jupyter)
+jupyter>=1.0,<2.0
